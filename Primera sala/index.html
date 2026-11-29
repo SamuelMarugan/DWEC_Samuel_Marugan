@@ -1,11 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TrabajoTema4</title>
+    <title>Sala 1 - Escape Room</title>
 </head>
 <body>
-    
+    <header>
+        <h1>Escape Room - Primera Sala</h1>
+        <p>Progreso: Sala 1 de 3</p>
+    </header>
+
+    <main>
+        <section id="historia">
+            <h2>El despacho cerrado</h2>
+            <p>
+                Te despiertas en una habitación cerrada con llave. Sobre la mesa hay varios
+                objetos y una caja fuerte con un código numérico. Tendrás que inspeccionar
+                los elementos de la sala para encontrar la combinación y poder pasar a la siguiente sala.
+            </p>
+        </section>
+
+        <section id="elementos-sala">
+            <h2>Objetos de la sala</h2>
+            <p>Haz clic en cada elemento para examinarlo:</p>
+
+            <div>
+                <button type="button" id="btn-mesa">Examinar mesa</button>
+                <button type="button" id="btn-nota">Leer nota</button>
+                <button type="button" id="btn-caja">Revisar caja fuerte</button>
+            </div>
+
+            <div id="zona-pistas">
+                <h3>Información del objeto</h3>
+                <p id="texto-pista">Todavía no has examinado ningún objeto.</p>
+            </div>
+        </section>
+
+        <section id="reto">
+            <h2>Abrir la puerta</h2>
+            <form id="form-codigo">
+                <label for="input-codigo">Introduce el código de salida:</label>
+                <input type="text" id="input-codigo" name="codigo" placeholder="Ej: 1234" required>
+                <button type="submit" id="btn-comprobar">Comprobar</button>
+            </form>
+
+            <p id="mensaje-resultado"></p>
+
+            <button type="button" id="btn-siguiente" disabled>Pasar a la Segunda Sala</button>
+        </section>
+    </main>
+
+    <script src="../js/salauno.js"></script>
 </body>
 </html>

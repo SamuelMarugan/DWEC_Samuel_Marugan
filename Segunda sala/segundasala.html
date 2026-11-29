@@ -1,11 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SegundaSala</title>
+    <title>Sala 2 - Escape Room</title>
 </head>
 <body>
-    
+    <header>
+        <h1>Escape Room - Segunda Sala</h1>
+        <p>Progreso: Sala 2 de 3</p>
+    </header>
+
+    <main>
+        <section id="historia">
+            <h2>La sala de archivos</h2>
+            <p>
+                Has logrado cruzar la primera puerta y entras en una sala llena de estanterías
+                y carpetas desordenadas. Tendrás que buscar las pistas escondidas y organizarlas
+                para descubrir la clave de salida.
+            </p>
+        </section>
+
+        <section id="elementos-sala">
+            <h2>Buscar pistas</h2>
+            <p>Revisa los archivadores para recoger y consultar las pistas:</p>
+
+            <div>
+                <button type="button" id="btn-archivador-a">Revisar archivador A</button>
+                <button type="button" id="btn-archivador-b">Revisar archivador B</button>
+                <button type="button" id="btn-pizarra">Mirar pizarra</button>
+                <button type="button" id="btn-ver-pistas">Ver pistas guardadas</button>
+            </div>
+
+            <div id="zona-pistas">
+                <h3>Pistas encontradas</h3>
+                <ul id="lista-pistas"></ul>
+                <p id="texto-pista">Todavía no has recogido ninguna pista.</p>
+            </div>
+        </section>
+
+        <section id="reto">
+            <h2>Abrir la puerta</h2>
+            <form id="form-codigo">
+                <label for="input-codigo">Introduce la clave de salida:</label>
+                <input type="text" id="input-codigo" name="codigo" placeholder="Ej: ABCD" required>
+                <button type="submit" id="btn-comprobar">Comprobar</button>
+            </form>
+
+            <p id="mensaje-resultado"></p>
+
+            <button type="button" id="btn-siguiente" disabled>Pasar a la Tercera Sala</button>
+        </section>
+    </main>
+
+    <script src="../js/salados.js"></script>
 </body>
 </html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sala 3 - Escape Room</title>
+</head>
+<body>
+    <header>
+        <h1>Escape Room - Tercera Sala</h1>
+        <p>Progreso: Sala 3 de 3</p>
+    </header>
+
+    <main>
+        <section id="historia">
+            <h2>La cámara de seguridad</h2>
+            <p>
+                Estás en la última habitación antes de salir al exterior. La puerta principal
+                está bloqueada por un panel electrónico que tendrás que desactivar usando
+                los dispositivos de la sala.
+            </p>
+        </section>
+
+        <section id="elementos-sala">
+            <h2>Dispositivos de la sala</h2>
+            <p>Interactúa con los terminales para obtener información del sistema:</p>
+
+            <div>
+                <button type="button" id="btn-terminal">Consultar terminal</button>
+                <button type="button" id="btn-lector">Comprobar lector de tarjetas</button>
+                <button type="button" id="btn-panel">Inspeccionar panel central</button>
+            </div>
+
+            <div id="zona-pistas">
+                <h3>Estado del sistema</h3>
+                <p id="texto-pista">Esperando interacción con algún dispositivo.</p>
+            </div>
+        </section>
+
+        <section id="reto">
+            <h2>Desbloquear la salida final</h2>
+            <form id="form-codigo">
+                <label for="input-codigo">Introduce el código maestro:</label>
+                <input type="text" id="input-codigo" name="codigo" placeholder="Código maestro" required>
+                <button type="submit" id="btn-comprobar">Comprobar</button>
+            </form>
+
+            <p id="mensaje-resultado"></p>
+
+            <button type="button" id="btn-finalizar" disabled>Salir del Escape Room</button>
+        </section>
+    </main>
+
+    <script type="module" src="../js/salatres.js"></script>
+</body>
+</html>
