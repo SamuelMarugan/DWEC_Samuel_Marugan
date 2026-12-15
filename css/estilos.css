@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #1e293b, #0f172a);
+    color: #e2e8f0;
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+header,
+main {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    color: #38bdf8;
+    font-size: 2rem;
+}
+
+header p {
+    display: inline-block;
+    margin: 0;
+    padding: 4px 14px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 999px;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+
+section {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+h2 {
+    margin-top: 0;
+    color: #f8fafc;
+    font-size: 1.25rem;
+}
+
+h3 {
+    margin-top: 0;
+    color: #fbbf24;
+    font-size: 1rem;
+}
+
+
+#elementos-sala>div:first-of-type {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+    background-color: #7dd3fc;
+    transform: translateY(-1px);
+}
+
+button:disabled {
+    background-color: #475569;
+    color: #94a3b8;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+
+#btn-siguiente:not(:disabled),
+#btn-finalizar:not(:disabled) {
+    background-color: #22c55e;
+    color: #052e16;
+}
+
+#btn-siguiente:not(:disabled):hover,
+#btn-finalizar:not(:disabled):hover {
+    background-color: #4ade80;
+}
+
+
+#zona-pistas {
+    margin-top: 16px;
+    padding: 14px 16px;
+    background-color: #0f172a;
+    border-left: 4px solid #f59e0b;
+    border-radius: 8px;
+}
+
+#lista-pistas {
+    margin: 8px 0;
+    padding-left: 20px;
+}
+
+#texto-pista {
+    margin: 0;
+    color: #cbd5e1;
+}
+
+
+#form-codigo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+#input-codigo {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+#input-codigo:focus {
+    border-color: #38bdf8;
+}
+
+#mensaje-resultado {
+    min-height: 22px;
+    margin: 14px 0;
+    font-weight: 600;
+    color: #facc15;
+}
