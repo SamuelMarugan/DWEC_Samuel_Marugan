@@ -31,10 +31,10 @@ const despacho = Object.assign({}, configBase, {
         texto: "Las dos últimas cifras son los dos últimos dígitos del año de la caja fuerte."
     },
 
-    // Clonación profunda con structuredClone para copiar también el objeto anidado "datos"
+    // Clonación profunda con structuredClone
     cajaFuerte: structuredClone(cajaBase),
 
-    // Propiedades con funciones (métodos del objeto usando "this" y encadenamiento opcional "?.")
+    // Propiedades con funciones
     examinarMesa: function () {
         const pistaCajon = this.mesa?.cajon?.pista ?? "No hay pistas en el cajón.";
         return `La mesa es de ${this.mesa?.material}. Dentro del cajón hay un papel: "${pistaCajon}"`;
